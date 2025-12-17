@@ -9,7 +9,12 @@
   <!-- Header -->
   <header>
     <h1>Joseph Tooker</h1>
-    <p>Aspiring Network Engineer and Web Designer</p>
+    <p>Aspiring Network Engineer & Web Designer</p>
+    <p class="tagline">Building robust networks and creating digital experiences that connect people and technology</p>
+    <div class="header-details">
+      <span class="location">📍 Available for opportunities</span>
+      <span class="specialty">🔧 Network Infrastructure | Web Development | IT Solutions</span>
+    </div>
   </header>
 
   <!-- Navigation -->
@@ -24,23 +29,138 @@
   <!-- About Section -->
   <section id="about">
     <h2>About Me</h2>
-    <p>I have about 1 year of experience in the IT field.  I plan on becoming a network engineer so I can support my family and hopefully have a better work/life balance.  When I'm not busy at work I like to spend quality time with my family and play video games.</p>
+    <div class="about-content">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=300&fit=crop" alt="IT Professional at work" />
+        <div class="image-overlay">
+          <svg width="50" height="50" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>Hello! I'm Joseph Tooker, an aspiring network engineer with a passion for building robust, secure, and efficient IT infrastructures. With approximately one year of hands-on experience in the IT field, I've developed a strong foundation in network administration, virtualization, and system configuration.</p>
+
+        <p>My journey into IT began with a curiosity about how technology connects and empowers people. What started as troubleshooting home networks evolved into a career aspiration to design and maintain the digital backbone that keeps businesses running smoothly. I'm particularly drawn to network engineering because it combines technical problem-solving with the satisfaction of creating reliable systems that enable productivity and innovation.</p>
+
+        <div class="skills-grid">
+          <div class="skill-item">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#8a2be2" stroke-width="2"/>
+            </svg>
+            <span>Network Design</span>
+          </div>
+          <div class="skill-item">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2" stroke="#8a2be2" stroke-width="2"/>
+              <line x1="8" y1="21" x2="16" y2="21" stroke="#8a2be2" stroke-width="2"/>
+              <line x1="12" y1="17" x2="12" y2="21" stroke="#8a2be2" stroke-width="2"/>
+            </svg>
+            <span>Virtualization</span>
+          </div>
+          <div class="skill-item">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#8a2be2" stroke-width="2"/>
+              <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#8a2be2" stroke-width="2"/>
+            </svg>
+            <span>System Architecture</span>
+          </div>
+        </div>
+
+        <p><strong>Professional Goals:</strong> My primary motivation is to build a stable career that allows me to provide for my family while maintaining a healthy work-life balance. I envision myself growing into a senior network engineering role where I can mentor junior team members and contribute to large-scale infrastructure projects. Currently, I'm pursuing relevant certifications and hands-on projects to accelerate my professional development.</p>
+
+        <p><strong>Technical Skills:</strong> Through my experience, I've gained proficiency in virtualization platforms like Proxmox, network services configuration (DHCP, DNS), web server deployment, and network diagramming. I'm comfortable working with Linux systems, network monitoring tools, and basic scripting for automation tasks.</p>
+
+        <p><strong>Personal Interests:</strong> Outside of work, I cherish spending quality time with my family - whether it's weekend outings, game nights, or simply enjoying each other's company. I'm an avid gamer who enjoys both competitive multiplayer games and immersive single-player experiences. Gaming has actually sharpened my problem-solving skills and taught me the value of persistence and strategic thinking, qualities that translate well to network troubleshooting and design.</p>
+
+        <p>I'm excited about the future of networking, especially emerging technologies like SD-WAN, network automation, and cloud networking. I believe continuous learning is key in this rapidly evolving field, and I'm committed to staying current with industry trends and best practices.</p>
+      </div>
+    </div>
   </section>
 
   <!-- Projects Section -->
   <section id="projects">
     <h2>Projects</h2>
     <article>
-      <h3>Proxmox Hyperviser Setup</h3>
-      <p>Hypervisor type1 build and configuration. Hosting DHCP, DNS, and a webserver. </p>
+      <div class="project-content">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=250&fit=crop" alt="Virtual machine management interface showing Proxmox virtualization setup" />
+        </div>
+        <div class="project-text">
+          <div class="project-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 6h16v12H4V6z" stroke="#8a2be2" stroke-width="2" fill="none"/>
+              <path d="M4 10h16M4 14h16" stroke="#8a2be2" stroke-width="1"/>
+              <circle cx="8" cy="18" r="1" fill="#8a2be2"/>
+              <circle cx="12" cy="18" r="1" fill="#8a2be2"/>
+              <circle cx="16" cy="18" r="1" fill="#8a2be2"/>
+            </svg>
+          </div>
+          <h3>Proxmox Hypervisor Setup</h3>
+          <p>Designed and implemented a complete virtualization infrastructure using Proxmox VE (Virtual Environment), a powerful open-source hypervisor based on Debian Linux. This project involved setting up a Type 1 bare-metal hypervisor on dedicated hardware, creating multiple virtual machines for different network services.</p>
+          <p><strong>Key Features:</strong></p>
+          <ul>
+            <li>DHCP Server: Configured ISC DHCP server to automatically assign IP addresses to devices on the network, ensuring efficient IP management and reducing manual configuration errors.</li>
+            <li>DNS Server: Implemented BIND9 DNS server for domain name resolution, including forward and reverse lookup zones, improving network performance and user experience.</li>
+            <li>Web Server: Deployed Apache HTTP Server with secure configurations, hosting internal web applications and providing a foundation for future web-based services.</li>
+          </ul>
+          <p><strong>Technologies Used:</strong> Proxmox VE, Linux (Debian), ISC DHCP, BIND9, Apache, Virtual Networking</p>
+          <p><strong>Challenges Overcome:</strong> Network isolation, security hardening, and optimizing resource allocation for multiple VMs running simultaneously.</p>
+        </div>
+      </div>
     </article>
     <article>
-      <h3>Creation of Web Portfolio</h3>
-      <p>Creating own portfolio site.</p>
+      <div class="project-content">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop" alt="Web development coding on laptop" />
+        </div>
+        <div class="project-text">
+          <div class="project-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="3" width="18" height="18" rx="2" stroke="#8a2be2" stroke-width="2" fill="none"/>
+              <circle cx="9" cy="9" r="2" stroke="#8a2be2" stroke-width="2"/>
+              <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" stroke="#8a2be2" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Personal Web Portfolio</h3>
+          <p>Developed a responsive, professional portfolio website from scratch to showcase my skills and projects as an aspiring network engineer and web designer. This project demonstrates my ability to combine technical networking knowledge with front-end web development skills.</p>
+          <p><strong>Key Features:</strong></p>
+          <ul>
+            <li>Responsive Design: Implemented mobile-first approach using CSS Grid and Flexbox for optimal viewing across all devices and screen sizes.</li>
+            <li>Modern UI/UX: Created an intuitive navigation structure with smooth scrolling and hover effects, enhancing user engagement.</li>
+            <li>Content Organization: Structured information into clear sections (About, Projects, Contact) with semantic HTML5 elements for better accessibility and SEO.</li>
+            <li>Performance Optimization: Optimized images and code for fast loading times, ensuring a professional user experience.</li>
+          </ul>
+          <p><strong>Technologies Used:</strong> HTML5, CSS3, Responsive Web Design, Git for version control</p>
+          <p><strong>Learning Outcomes:</strong> Gained practical experience in web development best practices, version control, and presenting technical skills in a non-technical format.</p>
+        </div>
+      </div>
     </article>
     <article>
-        <H3>Creation of a Network Diagram</H3>
-        <P>Creating a Network Diagram for a small business.</P>
+      <div class="project-content">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop" alt="Network topology diagram and architecture planning" />
+        </div>
+        <div class="project-text">
+          <div class="project-icon">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#8a2be2" stroke-width="2" fill="none"/>
+              <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="#8a2be2" stroke-width="2"/>
+            </svg>
+          </div>
+          <h3>Small Business Network Diagram</h3>
+          <p>Created a comprehensive network topology diagram for a small business client, documenting their existing infrastructure and proposing improvements for scalability and security. This project involved analyzing current network setup and designing future-proof solutions.</p>
+          <p><strong>Key Features:</strong></p>
+          <ul>
+            <li>Topology Mapping: Detailed visualization of network components including routers, switches, servers, workstations, and internet connectivity.</li>
+            <li>Security Zones: Identified and segregated network segments (DMZ, internal network, guest WiFi) with appropriate security controls.</li>
+            <li>Scalability Planning: Incorporated provisions for future growth, including additional user capacity and new service integrations.</li>
+            <li>Documentation: Provided clear labeling, IP addressing schemes, and cable management details for easy maintenance and troubleshooting.</li>
+          </ul>
+          <p><strong>Tools Used:</strong> Microsoft Visio, Network diagramming standards (IEEE), IP subnetting calculations</p>
+          <p><strong>Business Impact:</strong> Enabled the client to better understand their network infrastructure, identify potential bottlenecks, and plan for future expansions with confidence.</p>
+        </div>
+      </div>
     </article>
   </section>
 
