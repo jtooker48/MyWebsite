@@ -9,13 +9,13 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   background-color: #db2323;
-  color: #333;
+  color: #aef30d;
 }
 
 /* Header */
 header {
   background: #67b96a;
-  color: white;
+  color: rgba(97, 12, 235, 0.534);
   text-align: center;
   padding: 2rem 1rem;
 }
@@ -44,7 +44,7 @@ nav ul li {
 }
 
 nav ul li a {
-  color: white;
+  color: rgb(82, 27, 233);
   text-decoration: none;
   padding: 0.5rem;
   transition: background 0.3s;
@@ -69,7 +69,7 @@ section h2 {
 
 /* Projects */
 article {
-  background: white;
+  background: rgb(36, 12, 247);
   padding: 1rem;
   margin-bottom: 1rem;
   border-radius: 6px;
